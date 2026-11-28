@@ -7,4 +7,4 @@ URL-REGEX,^https:\/\/api\.bilibili\.com\/x\/report\/click\/ios$
 URL-REGEX,^https:\/\/app\.bilibili\.com\/bilibili\.app\.viewunite\.v1\.View\/PlayPause$
 
 # 中国移动
-URL-REGEX,^https:\/\/res\.app\.coc\.10086\.cn\/group1\/M00\/13\/6B\/.*\.jpg\?fmt=webp$
+URL-REGEX,https:\/\/res\.app\.coc\.10086\.cn\/.*\.[jpg|png]\?fmt=webp$
