@@ -1,0 +1,7 @@
+# 京东广告过滤
+URL-REGEX,^https:\/\/ex\.m\.jd\.com\/exception_monitor\/report$
+
+# bilibili
+URL-REGEX,^https:\/\/grpc\.biliapi\.net\/bilibili\.app\.viewunite\.v1\.View\/PlayPause$
+URL-REGEX,^https:\/\/api\.bilibili\.com\/x\/report\/click\/ios$
+URL-REGEX,^https:\/\/app\.bilibili\.com\/bilibili\.app\.viewunite\.v1\.View\/PlayPause$
